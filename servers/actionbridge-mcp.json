@@ -1,0 +1,9 @@
+{
+  "name": "ActionBridge & SymReferee MCP",
+  "url": "https://github.com/yibai2175-ai/actionbridge-mcp",
+  "category": "developer-tools",
+  "transport": "http",
+  "description": "Zero-key Streamable HTTP MCP server with 22 read-only tools for OpenAPI/RFC 9728 OAuth 2.1 auditing, security and token-budget checks, SSE migration, .mcp.json diagnostics, and LaTeX/BibTeX verification. Endpoint: `https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/mcp` \u00b7 [Playground](https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/playground)",
+  "endpoint": "https://actionbridge-mcp-hf3mflzhvq-de.a.run.app/mcp",
+  "registry": "io.github.yibai2175-ai/actionbridge-mcp"
+}
